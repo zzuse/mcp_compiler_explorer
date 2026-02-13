@@ -1,0 +1,11 @@
+// generate from command "connect to a remote HTTP server that implements the MCP protocol"
+// testing using DANGEROUSLY_OMIT_AUTH=true npx @modelcontextprotocol/inspector
+{
+    "servers": {
+        "my-mcp-server-4620e938": {
+            "url": "http://localhost:8000/sse",
+            "type": "http"
+        }
+    },
+    "inputs": []
+}
